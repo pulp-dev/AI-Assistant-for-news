@@ -1,6 +1,6 @@
 {
-  "generated_from_snapshot_msk": "2026-12-08T20:49:04+03:00",
-  "generated_from_snapshot_utc": "2026-12-08T17:49:04+00:00",
+  "generated_from_snapshot_msk": "2026-12-09T06:22:35+03:00",
+  "generated_from_snapshot_utc": "2026-12-09T03:22:35+00:00",
   "key_rate_scenario_pct": 14.0,
   "count": 70,
   "rows": [
@@ -314,7 +314,7 @@
       "isin": "RU000A10CU55",
       "name": "АФК Система 002Р-05",
       "event_date": "2027-09-16",
-      "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
     },
     {
       "isin": "RU000A109KY4",
