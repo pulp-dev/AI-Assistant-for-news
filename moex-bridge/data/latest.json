@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-09T20:09:09+00:00",
-  "generated_at_msk": "2026-12-09T23:09:09+03:00",
+  "generated_at_utc": "2026-12-10T22:06:24+00:00",
+  "generated_at_msk": "2026-12-11T01:06:24+03:00",
   "source": "MOEX ISS",
   "source_base": "https://iss.moex.com/iss",
   "note": "Public MOEX ISS data may be delayed. Calculated yields are transparent analytical fields, not exchange trading signals.",
