@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-10T21:59:22+00:00",
-  "generated_at_msk": "2026-12-11T00:59:22+03:00",
+  "generated_at_utc": "2026-12-11T22:55:07+00:00",
+  "generated_at_msk": "2026-12-12T01:55:07+03:00",
   "source": "MOEX ISS",
   "coverage": [
     "TQCB",
@@ -11,11 +11,11 @@
     "TQOB": 61
   },
   "total": 3087,
-  "bond_metadata_generated_at_utc": "2026-12-10T18:21:30+00:00",
+  "bond_metadata_generated_at_utc": "2026-12-11T19:41:23+00:00",
   "with_rating": 0,
-  "with_offer_metadata": 557,
+  "with_offer_metadata": 555,
   "market_data_stale": true,
-  "fallback_commit": "acab8c2bc981677df9a183e7209a0fde21b19788",
+  "fallback_commit": "0714e76bcbfe61de51f09647722d76df40632e92",
   "fetch_errors": [
     "TQCB: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>",
     "TQOB: URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
