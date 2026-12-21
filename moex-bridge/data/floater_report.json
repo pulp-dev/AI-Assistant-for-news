@@ -1,6 +1,6 @@
 {
-  "generated_from_snapshot_msk": "2026-12-19T00:40:47+03:00",
-  "generated_from_snapshot_utc": "2026-12-18T21:40:47+00:00",
+  "generated_from_snapshot_msk": "2026-12-21T17:30:26+03:00",
+  "generated_from_snapshot_utc": "2026-12-21T14:30:26+00:00",
   "key_rate_scenario_pct": 14.0,
   "count": 70,
   "rows": [
@@ -398,7 +398,7 @@
       "isin": "RU000A10A7C4",
       "name": "Европлан 001P-08",
       "event_date": "2027-11-18",
-      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
+      "error": "URLError: <urlopen error timed out>"
     },
     {
       "isin": "RU000A1079S6",
