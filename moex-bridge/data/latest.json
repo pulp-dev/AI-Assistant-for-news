@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-21T22:25:12+00:00",
-  "generated_at_msk": "2026-12-22T01:25:12+03:00",
+  "generated_at_utc": "2026-12-22T13:38:47+00:00",
+  "generated_at_msk": "2026-12-22T16:38:47+03:00",
   "source": "MOEX ISS",
   "source_base": "https://iss.moex.com/iss",
   "note": "Public MOEX ISS data may be delayed. Calculated yields are transparent analytical fields, not exchange trading signals.",
@@ -148,7 +148,7 @@
     {
       "secid": "RU000A10AC91",
       "ok": false,
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
     },
     {
       "secid": "RU000A0ZYQY7",
@@ -178,7 +178,7 @@
     {
       "secid": "RU000A105M91",
       "ok": false,
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
     },
     {
       "secid": "RU000A10CKZ0",
@@ -208,7 +208,7 @@
     {
       "secid": "RU000A104Z48",
       "ok": false,
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
     },
     {
       "secid": "RU000A10AC75",
@@ -253,7 +253,7 @@
     {
       "secid": "RU000A109ZQ8",
       "ok": false,
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
     },
     {
       "secid": "RU000A10A349",
@@ -333,7 +333,7 @@
     {
       "secid": "RU000A109JZ3",
       "ok": false,
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
     },
     {
       "secid": "RU000A10B4D8",
@@ -473,7 +473,7 @@
     {
       "secid": "RU000A109KX6",
       "ok": false,
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
     },
     {
       "secid": "RU000A109DT9",
@@ -493,7 +493,7 @@
     {
       "secid": "RU000A109XR1",
       "ok": false,
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
     },
     {
       "secid": "RU000A109T41",

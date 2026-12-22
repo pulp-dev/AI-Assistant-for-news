@@ -1,6 +1,6 @@
 {
-  "generated_from_snapshot_msk": "2026-12-22T01:25:12+03:00",
-  "generated_from_snapshot_utc": "2026-12-21T22:25:12+00:00",
+  "generated_from_snapshot_msk": "2026-12-22T16:38:47+03:00",
+  "generated_from_snapshot_utc": "2026-12-22T13:38:47+00:00",
   "key_rate_scenario_pct": 14.0,
   "count": 70,
   "rows": [
@@ -38,7 +38,7 @@
       "isin": "RU000A109ZQ8",
       "name": "Россети 001P-14R",
       "event_date": "2026-10-22",
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
     },
     {
       "isin": "RU000A10A349",
@@ -140,7 +140,7 @@
       "isin": "RU000A109JZ3",
       "name": "РУСАЛ 001P-10",
       "event_date": "2027-03-06",
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
     },
     {
       "isin": "RU000A10B4D8",
@@ -332,7 +332,7 @@
       "isin": "RU000A109KX6",
       "name": "ВИС Финанс БО-П06",
       "event_date": "2027-09-22",
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
     },
     {
       "isin": "RU000A109DT9",
@@ -356,7 +356,7 @@
       "isin": "RU000A109XR1",
       "name": "Акрон 001Р-05",
       "event_date": "2027-10-14",
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
     },
     {
       "isin": "RU000A109T41",
