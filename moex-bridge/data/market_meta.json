@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-21T22:10:45+00:00",
-  "generated_at_msk": "2026-12-22T01:10:45+03:00",
+  "generated_at_utc": "2026-12-22T13:32:19+00:00",
+  "generated_at_msk": "2026-12-22T16:32:19+03:00",
   "source": "MOEX ISS",
   "coverage": [
     "TQCB",
@@ -11,9 +11,9 @@
     "TQOB": 61
   },
   "total": 3087,
-  "bond_metadata_generated_at_utc": "2026-12-21T10:42:02+00:00",
+  "bond_metadata_generated_at_utc": "2026-12-22T10:20:03+00:00",
   "with_rating": 0,
-  "with_offer_metadata": 555,
+  "with_offer_metadata": 553,
   "market_data_stale": true,
   "fallback_commit": "df64bbabc4ffd450021371cd6043194e69165d83",
   "fetch_errors": [
