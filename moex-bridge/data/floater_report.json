@@ -1,6 +1,6 @@
 {
-  "generated_from_snapshot_msk": "2026-12-28T18:48:13+03:00",
-  "generated_from_snapshot_utc": "2026-12-28T15:48:13+00:00",
+  "generated_from_snapshot_msk": "2026-12-29T03:29:47+03:00",
+  "generated_from_snapshot_utc": "2026-12-29T00:29:47+00:00",
   "key_rate_scenario_pct": 14.0,
   "count": 70,
   "rows": [
@@ -50,7 +50,7 @@
       "isin": "RU000A108G05",
       "name": "ЕвразХолдинг Финанс 003P-01",
       "event_date": "2026-11-07",
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
     },
     {
       "isin": "RU000A10A7H3",
@@ -74,7 +74,7 @@
       "isin": "RU000A10AFW1",
       "name": "Россети Московский регион 1Р08",
       "event_date": "2026-12-14",
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
     },
     {
       "isin": "RU000A107DS5",
@@ -92,7 +92,7 @@
       "isin": "RU000A10AG22",
       "name": "ЭН+ Гидро 001РС-06",
       "event_date": "2026-12-15",
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
     },
     {
       "isin": "RU000A107HR8",
@@ -290,7 +290,7 @@
       "isin": "RU000A108LF3",
       "name": "Ростелеком 001P-08R",
       "event_date": "2027-09-02",
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
     },
     {
       "isin": "RU000A109LC8",
@@ -308,7 +308,7 @@
       "isin": "RU000A109JW0",
       "name": "КАМАЗ БО-П12",
       "event_date": "2027-09-14",
-      "error": "URLError: <urlopen error timed out>"
+      "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>"
     },
     {
       "isin": "RU000A10CU55",
